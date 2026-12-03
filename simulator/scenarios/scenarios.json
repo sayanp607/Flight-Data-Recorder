@@ -1,0 +1,30 @@
+{
+  "_disclaimer": "EDUCATIONAL SIMULATION ONLY. Simplified synthetic flight parameters for software-only recorder testing.",
+  "scenarios": [
+    {
+      "id": "normal_climb",
+      "name": "Normal Climb",
+      "description": "Altitude rises steadily from taxi/takeoff into climb and cruise; speed and temperature vary gradually."
+    },
+    {
+      "id": "rapid_descent",
+      "name": "Rapid Descent",
+      "description": "Altitude decreases rapidly (verticalSpeedMs < -15 m/s), triggering vertical-rate warnings and event markers."
+    },
+    {
+      "id": "temp_excursion",
+      "name": "Temperature Excursion",
+      "description": "Equipment temperature rises beyond the 70 °C demo limit, recording a critical threshold marker."
+    },
+    {
+      "id": "power_fluctuation",
+      "name": "Power Fluctuation",
+      "description": "Electrical bus voltage dips below 25 V and current fluctuates, testing bus power calculation and anomaly timeline."
+    },
+    {
+      "id": "sensor_dropout",
+      "name": "Sensor Dropout",
+      "description": "One or more parameters become unavailable (null) mid-flight, verifying explicit missing-data handling."
+    }
+  ]
+}

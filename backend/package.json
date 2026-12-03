@@ -1,0 +1,10 @@
+{
+  "name": "flight-data-recorder-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API, SQLite recorder persistence, and WebSocket stream for Embedded Flight Data Recorder Simulator",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/recorder.test.js"
+  }
+}
